@@ -1,4 +1,4 @@
-# **Welcome to the DiamondBrokeMessage-MC-Plugin wiki!**
+# **Welcome to the DiamondBrokeMessage wiki!**
 
 This is a simple plugin that tells every player in the server that PLAYERNAME broke a diamond ore.
 
