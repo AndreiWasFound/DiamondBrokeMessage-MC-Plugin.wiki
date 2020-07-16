@@ -1,6 +1,6 @@
 # **Welcome to the DiamondBrokeMessage wiki!**
 
-This is a simple plugin that tells every player in the server that PLAYERNAME broke a diamond ore.
+DiamondBrokeMessage is a simple plugin that tells every player in the server that PLAYERNAME broke a diamond ore.
 
 You can configure what message will be sent to the chat and the console, select if you only want to broadcast the message to the OPs or the console, in the config.yml.
 
