@@ -1,6 +1,6 @@
 # **Welcome to the DiamondBrokeMessage wiki!**
 
-This is my first plugin! Report bugs by Discord! https://discord.gg/pRJ8tbF
+This is my first plugin! Report bugs via Discord! https://discord.gg/pRJ8tbF
 Missing feature? Request in my Discord server! https://discord.gg/pRJ8tbF
 
 - Reload the plugin (/diamondbrokemessage reload) if you change the config!
