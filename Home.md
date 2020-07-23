@@ -1,9 +1,26 @@
 # **Welcome to the DiamondBrokeMessage wiki!**
 
-DiamondBrokeMessage is a simple plugin that tells every player in the server that PLAYERNAME broke a diamond ore.
+This is my first plugin! Report bugs by Discord! https://discord.gg/pRJ8tbF
+Missing feature? Request in my Discord server! https://discord.gg/pRJ8tbF
 
-You can configure what message will be sent to the chat and the console, select if you only want to broadcast the message to the OPs or the console, in the config.yml.
+- Reload the plugin (/diamondbrokemessage reload) if you change the config!
 
-More support for this plugin and my other ones will be available on my discord server, [here](https://discord.com/invite/9syXCNn). Also i will ping everyone when an update releases for any of my plugins so you can stay up-to-date with all of my plugins.
+Plugin summary:
+Tells every player in the server AND the console that PLAYERNAME broke a diamond ore.
 
-Also this plugin is available on spigot: [DiamondBrokeMessage]( https://www.spigotmc.org/resources/diamondbrokemessage.80958/)
+Options:
+The config.yml let's you choose:
+- the message that will be sent in the chat;
+- if the message will be only sent to the OPs, or the players that have diamondbrokemessage.getmessage permission;
+- if the message will be only sent to the console.
+
+Commands:
+- /diamondbrokemessage reload (Reloads the config)
+
+Permissions:
+- diamondbrokemessage.getmessage (if only-ops in config is set to true)
+- diamondbrokemessage.reload (use /diamondbrokemessage reload)
+
+Other information:
+- You can do (simple) plugin requests in my Discord server https://discord.gg/pRJ8tbF
+- This plugin uses bStats. You can find the stats about this plugin here https://bstats.org/plugin/bukkit/DiamondBrokeMessage/8254.
